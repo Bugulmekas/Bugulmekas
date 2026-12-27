@@ -59,6 +59,20 @@ PROJECTS = [
         "title": "dpi-bypass",
         "desc": "Android-обход DPI без root: VpnService + локальный SOCKS5 ByeDPI, стратегии split и disorder.",
     },
+    {
+        "repo": "netlab-report-skill",
+        "index": "05",
+        "accent": VIOLET,
+        "title": "netlab-report-skill",
+        "desc": "AI-скилл для сетевых практик: VirtualBox, Packet Tracer, скриншоты и отчёт DOCX.",
+    },
+    {
+        "repo": "kursach-consilium",
+        "index": "06",
+        "accent": MAGENTA,
+        "title": "kursach-consilium",
+        "desc": "Консилиум и инструменты для курсовой: MCP Word, рамки, штампы, библиография и QA.",
+    },
 ]
 
 LANG_LABEL = {
@@ -73,7 +87,7 @@ LANG_LABEL = {
     "CSS": "CSS",
 }
 
-STACK = ["PowerShell", "C++", "Java", "Kotlin", "Android", "WinForms", "Windows", "Git", "GitHub", "Photoshop"]
+STACK = ["PowerShell", "Python", "C++", "Java", "Kotlin", "Android", "WinForms", "Windows", "Git", "GitHub", "Photoshop"]
 
 
 # ---------------------------------------------------------------- api

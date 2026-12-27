@@ -17,7 +17,7 @@
   name     = Bugulmek
   role     = разработчик утилит для Windows
   focus    = GUI · автоматизация · обход блокировок
-  langs    = PowerShell, C++, Java, Kotlin
+  langs    = PowerShell, Python, C++, Java, Kotlin
   contact  = lordsamper9@gmail.com
 ```
 
@@ -27,7 +27,9 @@
 - ⚡ Делаю **удобные GUI** там, где обычно живёт консоль
 - 🛡️ Развиваю **[zapret-gui](https://github.com/Bugulmekas/zapret-gui)** — служба, стратегии, IPSet
 - 📱 Перенёс обход DPI на Android: **[dpi-bypass](https://github.com/Bugulmekas/dpi-bypass)** — без root, VpnService
-- 🧪 Экспериментирую с **C++ / Java / Kotlin / PowerShell**
+- 🧪 Собрал **[netlab-report-skill](https://github.com/Bugulmekas/netlab-report-skill)** — AI-скилл для сетевых практик: VirtualBox, Packet Tracer, отчёт DOCX
+- 🎓 **[kursach-consilium](https://github.com/Bugulmekas/kursach-consilium)** — доводка курсовой до защиты: консилиум, Word MCP, рамки и QA
+- 🧪 Экспериментирую с **C++ / Java / Kotlin / PowerShell / Python**
 - 🎯 Люблю, когда «просто работает» и выглядит аккуратно
 
 </td>
@@ -40,7 +42,7 @@
 
 ### <samp>❯ 02 · СТЕК</samp>
 
-<img src="assets/stack.svg" width="100%" alt="Стек: PowerShell, C++, Java, Kotlin, WinForms, Android, Windows, Git, GitHub, Photoshop" />
+<img src="assets/stack.svg" width="100%" alt="Стек: PowerShell, Python, C++, Java, Kotlin, WinForms, Android, Windows, Git, GitHub, Photoshop" />
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -82,6 +84,14 @@
   <img width="48%" src="assets/project-lavka-helper.svg" alt="Lavka_helper" />
 </a> <a href="https://github.com/Bugulmekas/LoveApp">
   <img width="48%" src="assets/project-loveapp.svg" alt="LoveApp" />
+</a>
+
+<br/>
+
+<a href="https://github.com/Bugulmekas/netlab-report-skill">
+  <img width="48%" src="assets/project-netlab-report-skill.svg" alt="netlab-report-skill" />
+</a> <a href="https://github.com/Bugulmekas/kursach-consilium">
+  <img width="48%" src="assets/project-kursach-consilium.svg" alt="kursach-consilium" />
 </a>
 
 <img src="assets/divider.svg" width="100%" alt="" />
