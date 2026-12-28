@@ -44,7 +44,7 @@
     <g font-family="'Cascadia Code','JetBrains Mono',Consolas,'Courier New',monospace">
       <text x="28" y="62" fill="#E7F2FF" font-size="14" letter-spacing="1">POWERSHELL</text>
       <rect x="196" y="49" width="700" height="12" rx="6" fill="#0E1626" stroke="#1C2B45"/>
-      <rect x="196" y="49" width="367" height="12" rx="6" fill="url(#neon)" filter="url(#soft)"/>
+      <rect x="196" y="49" width="366" height="12" rx="6" fill="url(#neon)" filter="url(#soft)"/>
       <text x="920" y="62" fill="#00F5FF" font-size="13" text-anchor="end">52%</text>
     </g>
     <g font-family="'Cascadia Code','JetBrains Mono',Consolas,'Courier New',monospace">
